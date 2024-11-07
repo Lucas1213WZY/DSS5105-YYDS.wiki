@@ -2,4 +2,4 @@
 
 # Main Functions
 
-# Contributors
+# Contibutors
