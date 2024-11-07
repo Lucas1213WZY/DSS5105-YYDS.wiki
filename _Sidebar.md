@@ -24,7 +24,7 @@
   - [Tools and Techniques](Future_Optimization#tools-and-techniques)
 
 - **Testing navigation**
-* [Subgroup A: GHG Emissions Calculation](Group-A/validation_root/docs/README)
-  * [Overview](Group-A/validation_root/docs/README#overview)
-  * [Features](Group-A/validation_root/docs/README#features)
-  * [Integration Guide](Group-A/validation_root/docs/integration_guide)
+  - [Subgroup A: GHG Emissions Calculation](../blob/main/Group%20A/validation_root/docs/README.md)
+     - [Overview](../blob/main/Group%20A/validation_root/docs/README.md#overview)
+     - [Features](../blob/main/Group%20A/validation_root/docs/README.md#features)
+     - [Integration Guide](../blob/main/Group%20A/validation_root/docs/integration_guide.md)
