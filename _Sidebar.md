@@ -24,7 +24,6 @@
   - [Tools and Techniques](Future_Optimization#tools-and-techniques)
 
 - **Testing navigation**
-[4. Functions](Functions)
 * [Subgroup A: GHG Emissions Calculation](../blob/main/Group%20A/validation_root/docs/README.md)
   * [Overview](../blob/main/Group%20A/validation_root/docs/README.md#overview)
   * [Features](../blob/main/Group%20A/validation_root/docs/README.md#features)
