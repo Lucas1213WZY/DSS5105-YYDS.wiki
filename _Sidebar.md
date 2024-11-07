@@ -1,9 +1,9 @@
 [Home](Home)
 
 - **Project: Greenhouse Gas Emission**
-  - [Background](#background)
-  - [Main Functions](#main-functions)
-  - [Contributors](#contributors)
+  - [Background](Project_Greenhouse_Gas_Emission#background)
+  - [Main Functions](Project_Greenhouse_Gas_Emission#main-functions)
+  - [Contributors](Project_Greenhouse_Gas_Emission#contributors)
 
 - **Techniques**
   - [Implementation Environment](Techniques#implementation-environment)
@@ -16,4 +16,3 @@
 - **Future Optimization**
   - [Optimization Strategies](Future_Optimization#optimization-strategies)
   - [Tools and Techniques](Future_Optimization#tools-and-techniques)
-
