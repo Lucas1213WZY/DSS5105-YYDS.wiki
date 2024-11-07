@@ -1,8 +1,3 @@
 Welcome to the DSS5105-YYDS wiki!
-呃呃呃、
-huhuhu
-ji
-\begin{equation}
-  x^2
-\end{equation}
+$x^2$
 [gre阅读.docx](https://github.com/user-attachments/files/17659212/gre.docx)
