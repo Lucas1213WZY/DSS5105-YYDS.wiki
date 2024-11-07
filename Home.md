@@ -1,1 +1,1 @@
-Welcome to the DSS5105-YYDS wiki!
+Welcome to the DSS5105-YYDS GHG Emissions Calculator project wiki! Here you'll find essential information about our Singapore office buildings emissions calculation application.
