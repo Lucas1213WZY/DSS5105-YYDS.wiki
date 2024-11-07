@@ -22,3 +22,10 @@
 - **Future Optimization**
   - [Optimization Strategies](Future_Optimization#optimization-strategies)
   - [Tools and Techniques](Future_Optimization#tools-and-techniques)
+
+- **Testing navigation**
+## [4. Functions](Functions)
+* [Subgroup A: GHG Emissions Calculation](Group-A/validation_root/docs/README)
+  * [Overview](Group-A/validation_root/docs/README#overview)
+  * [Features](Group-A/validation_root/docs/README#features)
+  * [Integration Guide](Group-A/validation_root/docs/integration_guide)
