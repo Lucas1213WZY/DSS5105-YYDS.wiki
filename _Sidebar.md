@@ -1,9 +1,9 @@
 [Home](Home)
 
 - **Project: Greenhouse Gas Emission**
-  - [Background](Project_Greenhouse_Gas_Emission#background)
-  - [Main Functions](Project_Greenhouse_Gas_Emission#main-functions)
-  - [Contributors](Project_Greenhouse_Gas_Emission#contributors)
+  - [Background](#background)
+  - [Main Functions](#main-functions)
+  - [Contributors](#contributors)
 
 - **Techniques**
   - [Implementation Environment](Techniques#implementation-environment)
