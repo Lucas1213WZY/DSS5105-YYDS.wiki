@@ -1,26 +1,60 @@
 # GHG Emissions Calculator Dashboard
 
-## Overview
-Our GHG Emissions Calculator Dashboard is designed to help Singaporean office buildings estimate, analyze, and benchmark their greenhouse gas emissions. This dashboard provides an intuitive user experience with options for data input, quality checks, benchmarking, report generation, and assistance through a chatbot.
+## User Interface Design
+
+**Design Goals and Philosophy**  
+The user interface for the GHG Emissions Calculator Dashboard is designed with simplicity and accessibility in mind, ensuring that non-experts can effectively input and analyze data related to greenhouse gas emissions. Our goal was to create an intuitive and user-friendly platform that makes emissions tracking straightforward for facility managers, sustainability teams, and decision-makers within Singapore’s office buildings.
+
+**Target Audience**  
+This application is built for a range of users, from building administrators to sustainability coordinators, who may not have a technical background in emissions calculations. By providing clear guidance, validation checks, and visual cues, the interface supports users in navigating complex environmental data with confidence.
+
+**Key Design Principles**  
+- **Clarity:** Clear labels, tooltips, and prompts guide users through data entry and report generation.
+- **Error Prevention:** Built-in data validation and quality checks reduce the risk of incorrect data entries, supporting more reliable outcomes.
+- **Flexibility:** The platform supports both file upload and manual data entry to accommodate various data availability scenarios.
+- **Engagement:** Interactive components, such as dynamic data visualizations, make emissions data more comprehensible and engaging.
 
 ---
 
 ## Pages
 
 ### 1. Data Input
+
 **Description:**  
-The Data Input page allows users to upload data files or manually input data necessary for calculating emissions.
+The Data Input page is the starting point for users to provide their data for emissions calculations. It offers two methods for data entry—file upload and manual input—catering to users with different data access levels. This page addresses the key design goals of clarity, flexibility, and error prevention.
 
 **Features:**
-- **File Upload:** Users can drag and drop or browse files to upload relevant emissions data.
-- **Manual Input:** An option to enter building information manually, including region, zip code, building size, and employee count.
+1. **File Upload Option:**
+   - **Purpose:** Designed for users who already have emissions-related data in a structured file format, like CSV or Excel.
+   - **Usage:** Users can drag and drop their file into the designated area or browse to locate it on their device.
+   - **Data Validation:** The system checks file integrity and format compatibility before accepting it. This minimizes user errors and supports consistent data quality.
+
+2. **Manual Input Option:**
+   - **Purpose:** Offers an alternative for users who may not have pre-compiled data files, allowing them to input details directly through a form.
+   - **Fields:** Users can input information such as:
+     - **Region** (select from a dropdown for standardization)
+     - **Zip Code** (validates format to prevent errors)
+     - **Building Name** (identifies the source of data)
+     - **Size (sqft)** (prompts with units to avoid confusion)
+     - **Year** (validates range to avoid unrealistic entries)
+     - **Number of Employees** (used in calculations for scope of emissions)
+
+**How It Addresses Key Issues:**
+- **User-Friendliness**: By providing two distinct input options, this page makes it accessible for both novice users (manual input) and more experienced users (file upload).
+- **Interactive Guides**: Tooltips and prompts guide users through each field, ensuring they understand the purpose of each input and reducing errors.
+- **Error Checking and Data Quality Validation**: The system automatically validates each input to ensure data quality. For example, zip codes are checked for format, year inputs are limited to plausible ranges, and numeric fields prevent text entries. This prevents data entry mistakes, helping users maintain data integrity from the start.
+- **Flexibility**: Users are free to choose the input method that best fits their data access, whether that’s uploading a file or manually entering details.
   
 **Usage Instructions:**
-1. Select either "Upload File" or "Manual Input" at the top.
-2. For manual input, complete the required fields like building size, region, and other specifics.
-3. Click "Proceed to Data Quality Check" to move to the next step.
+1. **Select Input Method**: Users choose either "Upload File" or "Manual Input" at the top of the page.
+2. **Provide Data**: Based on the selected method:
+   - **File Upload**: Drag and drop or browse for the file, then proceed once validated.
+   - **Manual Input**: Complete each field with required data.
+3. **Proceed to Data Quality Check**: Click the "Proceed to Data Quality Check" button to move to the next page, where the data undergoes additional quality checks.
 
----
+By addressing the issues of data quality, user guidance, and flexibility, this page ensures a solid foundation for accurate emissions calculations, making it accessible for users with varying levels of expertise and data readiness.
+
+--- 
 
 ### 2. Data Quality Check and Exploratory Data Analysis
 **Description:**  
