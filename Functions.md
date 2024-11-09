@@ -2,71 +2,62 @@
 
 ## Overview and Context
 
-**Design Background and Goals:**  
+### Design Background and Goals: 
 The user interface for the GHG Emissions Calculator Dashboard was carefully crafted with simplicity, accessibility, and inclusivity in mind. Recognizing that non-experts might struggle with traditional emissions tracking tools, our goal was to create an intuitive and user-friendly platform. This dashboard enables users to input and analyze greenhouse gas emissions data without requiring specialized knowledge. By focusing on a straightforward and approachable design, we aim to make emissions tracking an accessible process for facility managers, sustainability teams, and decision-makers within Singapore’s office buildings.
 
-**Objective:**\
+### Objective:
 Our objective is to empower organizations to monitor and reduce their GHG emissions by providing a tool that transforms complex data into actionable insights. This dashboard not only supports users in understanding their current emissions but also helps them make informed decisions about future reduction strategies.
 
-**Target Audience:**\
+### Target Audience:
 This application is built for a range of users, from building administrators to sustainability coordinators, who may not have a technical background in emissions calculations. By providing clear guidance, validation checks, and visual cues, the interface supports users in navigating complex environmental data with confidence.
+
+### Contents
+1. [User Interface Design](#user-interface-design)
+2. [Data Visualization and Reporting](#data-visualization-and-reporting)
+3. [Benchmarking and Recommendations](#benchmarking-and-recommendations)
 
 ---
 
 ## The User-Friendly Interface
 
-### Description:
-The Data Input page is the starting point for users to provide their data for emissions calculations. It offers two methods for data entry—file upload and manual input—catering to users with different data access levels. This page addresses the key design goals of clarity, flexibility, and error prevention.
+### Interface Overview
+The user interface of our GHG Emissions Calculator is designed to make complex emissions data accessible and straightforward to handle for all users, regardless of their technical background. With a streamlined layout and intuitive navigation, the interface guides users step-by-step through key sections: Data Input, Data Quality Check, Model Results and Benchmarking, Report and Chatbox, and Feedback. Each of these sections is crafted to simplify the user experience while ensuring data accuracy and relevance.
 
-### Understanding the Audience:
-* The primary users of this GHG Emission Calculator are likely non-experts in carbon auditing and environmental science, such as office managers, building administrators, or general staff responsible for sustainability initiatives.
+Our design embodies sustainability, featuring a green theme that aligns with our commitment to environmental consciousness, along with our team logo to build identity and trust. A sidebar is available for easy navigation, allowing users to move seamlessly between sections. Additionally, a Feedback section at the end of the dashboard invites users to share their thoughts and rate the calculator. All feedback is recorded in the backend for periodic review, helping us continuously improve and update the tool based on user insights.
 
-* Non-experts may not be familiar with complex environmental terms, data categories, or methodologies related to GHG emissions. Therefore, it was essential to simplify the interface and avoid technical jargon, focusing instead on intuitive and self-explanatory design.
+**Design Philosophy**\
+The core design philosophy focuses on usability, accessibility, and engagement. By emphasizing simplicity and ease of navigation, we ensure that users can quickly interact with the calculator to input data, conduct quality checks, view results, and access support. Key principles guiding our design include:
+* Ease of Data Entry: Providing straightforward options for both file uploads and manual data entry to accommodate diverse user needs.
+* Guidance and Error Prevention: Incorporating tooltips, real-time validation, and feedback mechanisms to minimize mistakes and support user accuracy.
+* Accessible and Consistent Layout: Ensuring the interface is readable, predictable, and easy to navigate, with consistent design elements across pages.
 
-* Ease of Data Entry: Non-professionals need an interface that minimizes confusion during data entry. We had to consider:
-  - Clearly labeled input fields with instructions.
-  - Ensuring data types (like numbers, dates) are correctly formatted and easily understandable.
-  - Validation checks to prevent incorrect or incomplete submissions.
+### Data Input Methods
+Recognizing that emissions data may come in various formats, we provided multiple input options to accommodate all users. The data input interface is designed to be as simple and clear as possible, allowing users to easily understand and upload their data.
+* File Upload: Users can upload emissions data files in the most common formats, including CSV and Excel. Upon uploading, the system performs file integrity checks to validate the format and structure, confirming whether the file is accepted and if the upload is successful. For successfully uploaded files, the system displays a preview of the first few rows to help users verify the data content.
+* Manual Input: For users who don’t have a complete data file, we offer a manual data entry option. All required data fields are organized into clearly labeled categories, making it easy for users to enter information in an orderly manner. Each input box provides contextual hints, ensuring that users understand what information is required and preventing confusion.
 
-* Guidance and Error Prevention: Users may not know what data is required or how to input it correctly. Therefore:
-  - We needed tooltips, interactive guides, and explanations to assist users.
-  - Error prevention and clear feedback messages were crucial for helping users fix input mistakes.
+### Interactive Guides and Tooltips
+To enhance accessibility for non-experts, each input field is supported by tooltips and interactive guides:
+* Field-Level Tooltips: Concise explanations accompany each field to clarify what data is needed (e.g., kWh for electricity usage).
+* Real-Time Feedback: Dash callbacks provide instant validation. If a user inputs incorrect data (e.g., text in a numeric field), a contextual error message prompts them to correct it immediately.
 
-* Simplifying Emission Metrics and Visualizations: Since emissions data can be complex and multi-dimensional, we needed to present it in a way that was accessible and meaningful to users without an environmental science background. 
-  - Visualizations should quickly convey key insights, such as total emissions, emission sources, and reduction potential.
-  - Comparison benchmarks needed to be intuitive, showing users how their emissions stack up against industry standards or similar buildings.
+### Data Validation and Error Checking
+We implemented comprehensive validation logic to ensure data accuracy and reliability:
+* Automatic Validation for Manual Entries: Numeric fields validate against acceptable ranges, preventing negative values or extremely high entries. Error messages appear in real time, allowing users to correct inputs before submission.
+* File Validation: For uploaded files, the system checks completeness and formatting, alerting users to inconsistencies. This validation process ensures that calculations are based on accurate, complete data, helping users achieve reliable results.
 
-* Readable and Accessible Interface: We prioritized readability by using large, legible fonts and a high-contrast color scheme to ensure the interface is accessible to all users, including those with visual impairments.
+### AI-Powered Chatbox
+Our GHG Emissions Calculator includes an AI-powered chatbox that provides users with instant support for any questions user may have about their generated reports. Once the report is produced, users can engage with the chatbox to clarify details, ask questions, and gain further insights into the data and model results.
 
-* Consistent Layout and Navigation: Keeping the layout consistent and predictable helps users find what they need quickly, making the application feel familiar and easy to navigate.
+The chatbox, integrated with OpenAI’s ChatGPT, is designed with a comprehensive understanding of our data sources and emissions calculation models. This allows it to deliver accurate, contextually relevant answers in real time. With its high efficiency and responsiveness, the chatbox aims to resolve user inquiries promptly, enhancing their experience and supporting informed decision-making.
 
-### Implementation in Dash:
-* Intuitive Data Input Interface:
-  - Each data entry field in the Dash interface is accompanied by descriptive labels, helping users understand what information is required.
-  - Tooltips and Interactive Guides: We added tooltips next to each input field that display concise explanations of the data needed. For example, a tooltip next to the “Electricity Usage” field explains the units (e.g., kWh) and how this data impacts emissions.
-  - Using Dash callbacks, we implemented real-time data validation for each field. If a user inputs data incorrectly (e.g., entering text in a numeric field), an error message appears instantly, guiding the user to correct their input. For mandatory fields, we provide warnings if left blank, ensuring users complete all essential inputs before submission.
+## Data Visualization and Reporting
+### Interactive Dashboards
 
-* Guided Workflow with Clear Steps:
-  - Step-by-Step Data Entry: For ease of use, we structured the data input into logical steps, guiding users through each emission category (e.g., electricity, transportation, water usage) in a progressive, step-by-step manner.
-  - Progress Indicators: A progress bar or navigation indicator shows users where they are in the data entry process, which helps to break down the task and make it feel manageable.
-
-### Data Validation and Error Checking:
-We implemented custom validation logic within Dash callbacks to ensure data quality. For the numeric fields, like energy consumption or transportation data, are validated to prevent negative or extremely high values, which could indicate errors. If an error occurs, we provide contextual feedback, such as “Please enter a valid number for electricity usage,” to help users quickly identify and correct the issue. Any errors or warnings appear immediately next to the relevant input field, keeping the feedback direct and clear. This minimizes user frustration and enhances data accuracy.
+### Reporting
 
 
-### Practical Implementation in Dash:
-* Using Dash Callbacks for Dynamic Interaction:
-We created callbacks that update in real-time, responding immediately to user input to ensure smooth, responsive interaction. Dash’s callback functions were instrumental in implementing features like real-time validation, dynamic tooltips, and interactive guides.
- 
-
-* Backend Logic for Data Validation:
-In the backend, we added validation logic for each input field to prevent invalid or incomplete data submissions. By using conditional statements within callbacks, we provide customized feedback based on the specific error, making error messages informative and helpful.
-
-* Providing Help and Support for Non-Experts:
-  - Tooltips were embedded directly within the interface using Dash components, ensuring help is always available. This helps non-experts understand each step without feeling overwhelmed by excessive information.
-  - Chatbox Section*: We also added a chatbox section or FAQ within the interface, allowing users to refer to it for additional guidance on complex concepts or common questions.
-
-## Data Visualization
-
-
-## Benchmarking
+## Benchmarking and Recommendations
+### Benchmarking System
+### Customized Recommendations
+### Scenario Modeling and Forecasting
