@@ -18,7 +18,7 @@ This application is built for a range of users, from building administrators to 
 
 ---
 
-## The User-Friendly Interface
+## User Interface Design
 
 ### Interface Overview
 The user interface of our GHG Emissions Calculator is designed to make complex emissions data accessible and straightforward to handle for all users, regardless of their technical background. With a streamlined layout and intuitive navigation, the interface guides users step-by-step through key sections: Data Input, Data Quality Check, Model Results and Benchmarking, Report and Chatbox, and Feedback. Each of these sections is crafted to simplify the user experience while ensuring data accuracy and relevance.
